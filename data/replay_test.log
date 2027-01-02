@@ -1,0 +1,3 @@
+[ACCEPT] seq=1 nonce=e90a9069b707 occupancy=1 event=ENTRY
+[ACCEPT] seq=2 nonce=c668a15ad456 occupancy=0 event=EXIT
+[REJECT_REPLAY] seq=1 nonce=e90a9069b707 (last_seq=2)

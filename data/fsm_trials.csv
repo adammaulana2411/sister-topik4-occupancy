@@ -1,0 +1,5 @@
+pattern,expected,predicted
+Masuk,Masuk,Masuk
+Keluar,Keluar,Keluar
+Berbalik,Berbalik,Berbalik
+Dua orang rapat,Dua orang rapat,Keluar

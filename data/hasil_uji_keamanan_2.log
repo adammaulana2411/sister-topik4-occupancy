@@ -1,0 +1,60 @@
+=== LAPORAN PENGUJIAN KEAMANAN 2 (ACL & AUTH) | 2027-01-01T14:24:18Z ===
+
+[SEC2-A] Koneksi menggunakan SAS token kedaluwarsa
+  Status Proteksi : PERLU CEK
+  Connect RC      : Success
+  Publish Status  : PUBACK(mid=1, rc=Success)
+  Disconnect RC   : Normal disconnection
+    [2027-01-01T14:24:04Z] CONNECT rc=Success
+    [2027-01-01T14:24:04Z] PUBLISH target=devices/occupancykel8/messages/events/ mid=1 rc=0
+    [2027-01-01T14:24:04Z] PUBACK mid=1 rc=Success
+    [2027-01-01T14:24:14Z] DISCONNECT rc=Normal disconnection
+
+[SEC2-B] SAS token lintas perangkat (signature tidak cocok)
+  Status Proteksi : PERLU CEK
+  Connect RC      : Success
+  Publish Status  : ATTEMPTED(mid=1, rc=0)
+  Disconnect RC   : Unspecified error
+    [2027-01-01T14:24:15Z] CONNECT rc=Success
+    [2027-01-01T14:24:15Z] PUBLISH target=devices/OccupancyKel7/messages/events/ mid=1 rc=0
+    [2027-01-01T14:24:15Z] DISCONNECT rc=Unspecified error
+
+[SEC2-C] Isolasi ACL topik (login sah mencoba tulis ke topik perangkat lain)
+  Status Proteksi : AMAN (DITOLAK)
+  Connect RC      : Success
+  Publish Status  : ATTEMPTED(mid=1, rc=0)
+  Disconnect RC   : Unspecified error
+    [2027-01-01T14:24:17Z] CONNECT rc=Success
+    [2027-01-01T14:24:17Z] PUBLISH target=devices/OccupancyKel7/messages/events/ mid=1 rc=0
+    [2027-01-01T14:24:17Z] DISCONNECT rc=Unspecified error
+
+=== LAPORAN PENGUJIAN KEAMANAN 2 (ACL & AUTH) | 2027-01-01T14:24:32Z ===
+
+[SEC2-A] Koneksi menggunakan SAS token kedaluwarsa
+  Status Proteksi : PERLU CEK
+  Connect RC      : Success
+  Publish Status  : PUBACK(mid=1, rc=Success)
+  Disconnect RC   : Normal disconnection
+    [2027-01-01T14:24:18Z] CONNECT rc=Success
+    [2027-01-01T14:24:18Z] PUBLISH target=devices/occupancykel8/messages/events/ mid=1 rc=0
+    [2027-01-01T14:24:19Z] PUBACK mid=1 rc=Success
+    [2027-01-01T14:24:29Z] DISCONNECT rc=Normal disconnection
+
+[SEC2-B] SAS token lintas perangkat (signature tidak cocok)
+  Status Proteksi : PERLU CEK
+  Connect RC      : Success
+  Publish Status  : ATTEMPTED(mid=1, rc=0)
+  Disconnect RC   : Unspecified error
+    [2027-01-01T14:24:29Z] CONNECT rc=Success
+    [2027-01-01T14:24:29Z] PUBLISH target=devices/OccupancyKel7/messages/events/ mid=1 rc=0
+    [2027-01-01T14:24:30Z] DISCONNECT rc=Unspecified error
+
+[SEC2-C] Isolasi ACL topik (login sah mencoba tulis ke topik perangkat lain)
+  Status Proteksi : AMAN (DITOLAK)
+  Connect RC      : Success
+  Publish Status  : ATTEMPTED(mid=1, rc=0)
+  Disconnect RC   : Unspecified error
+    [2027-01-01T14:24:31Z] CONNECT rc=Success
+    [2027-01-01T14:24:31Z] PUBLISH target=devices/OccupancyKel7/messages/events/ mid=1 rc=0
+    [2027-01-01T14:24:31Z] DISCONNECT rc=Unspecified error
+

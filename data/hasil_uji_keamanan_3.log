@@ -1,0 +1,17 @@
+=== LAPORAN PENGUJIAN KEAMANAN 3 (TRANSPORT & CLIENT ID) | 2027-01-01T14:28:24Z ===
+
+[SEC3-A] Penolakan koneksi MQTT plaintext pada port 1883
+  Waktu  : 2027-01-01T14:28:18Z
+  Status : LULUS (AMAN)
+  Detail : Koneksi port 1883 ditolak/diblokir: TimeoutError (timed out)
+
+[SEC3-B] Validasi sertifikat TLS & cipher suite pada port 8883
+  Waktu  : 2027-01-01T14:28:23Z
+  Status : LULUS (AMAN)
+  Detail : TLS valid | versi=TLSv1.3 | cipher=TLS_AES_256_GCM_SHA384 (256 bit) | CN=*.device.azure-devices.net | kedaluwarsa_sertifikat=Mar  6 12:30:42 2027 GMT
+
+[SEC3-C] Ketidakcocokan client_id (PerangkatPalsu99 vs occupancykel8)
+  Waktu  : 2027-01-01T14:28:24Z
+  Status : LULUS (AMAN)
+  Detail : Broker merespons connect rc=Not authorized
+
